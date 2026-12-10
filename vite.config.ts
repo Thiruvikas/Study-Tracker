@@ -42,3 +42,7 @@ export default defineConfig(() => {
     },
   };
 });
+export default defineConfig({
+  base: '/Study-Tracker/',
+  // ...keep your existing plugins and config here
+});
