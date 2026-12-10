@@ -1,0 +1,6 @@
+{
+  "name": "CA Final Study Tracker",
+  "description": "Personal productivity, timestamp-accurate study timer, CA Final subject tracker, learning journal, analytics, and multi-sheet Excel reporting dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
